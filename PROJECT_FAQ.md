@@ -72,9 +72,20 @@ GitHub.
 
 ## How AI was used
 
-readme-autoupdate: the owner's statement on how AI was used to build this
-project has not been provided yet. This section is a placeholder and must be
-replaced with the owner's own text before publishing.
+readme-autoupdate was built with AI assistance at every stage, under the
+developer's direction. The work began with research, in which the developer
+used AI to explore possible approaches and tools. Based on that research, the
+developer chose the build path and designed a roadmap and a phased build plan
+together with AI. Development started only after the developer approved the
+plan. Claude Code then generated the code phase by phase, with each phase
+broken into many small parts so that every change stayed small and reviewable.
+Throughout development, the developer directed the work and tested each change
+manually.
+
+The developer configured Claude Code to always explain the reasoning behind
+every change, and read its full explanation for each one. The developer never
+shares API keys, tokens or other secrets with any AI tool, and the code they
+work on with AI contains no credentials.
 
 ## Known limitations
 
