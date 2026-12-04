@@ -84,8 +84,8 @@ manually.
 
 The developer configured Claude Code to always explain the reasoning behind
 every change, and read its full explanation for each one. The developer never
-shares API keys, tokens or other secrets with any AI tool, and the code they
-work on with AI contains no credentials.
+pastes API keys, tokens or other secrets into AI conversations, and the code
+they work on with AI contains no credentials.
 
 ## Known limitations
 
