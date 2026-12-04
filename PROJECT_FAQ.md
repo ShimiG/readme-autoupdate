@@ -78,7 +78,7 @@ used AI to explore possible approaches and tools. Based on that research, the
 developer chose the build path and designed a roadmap and a phased build plan
 together with AI. Development started only after the developer approved the
 plan. Claude Code then generated the code phase by phase, with each phase
-broken into many small parts so that every change stayed small and reviewable.
+broken into many small parts, and each feature was committed separately.
 Throughout development, the developer directed the work and tested each change
 manually.
 
