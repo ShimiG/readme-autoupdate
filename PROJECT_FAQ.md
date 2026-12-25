@@ -75,15 +75,15 @@ GitHub.
 readme-autoupdate was built with AI assistance at every stage, under my
 direction. I started with research, using AI to explore possible approaches and
 tools. Based on that research I chose the build path and designed a roadmap and
-phased build plan together with AI.
-<!-- [PROJECT-SPECIFIC SENTENCE: to be written by Shimi] -->
-Development started only after I approved the plan. Claude Code then generated
-the code phase by phase, with each phase broken into many small parts so every
-change stayed small and reviewable. Throughout development I directed the work
-and tested each change manually. I configured Claude Code to always explain the
-reasoning behind every change, and I read its full explanation for each one. I
-never paste API keys, tokens or other secrets into any AI tool, and the code I
-work on with AI contains no credentials.
+phased build plan together with AI. I chose to have every change arrive as a
+pull request so that I can review it, instead of letting the AI write whatever
+it wants. Development started only after I approved the plan. Claude Code then
+generated the code phase by phase, with each phase broken into many small parts
+so every change stayed small and reviewable. Throughout development I directed
+the work and tested each change manually. I configured Claude Code to always
+explain the reasoning behind every change, and I read its full explanation for
+each one. I never paste API keys, tokens or other secrets into any AI tool, and
+the code I work on with AI contains no credentials.
 
 ## Known limitations
 
