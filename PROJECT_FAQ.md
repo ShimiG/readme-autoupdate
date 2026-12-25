@@ -70,22 +70,20 @@ reading, searching and editing tools, with no shell or network tools. Apart
 from installing Claude Code from npm, the workflow scripts contact only
 GitHub.
 
-## How AI was used
+## How AI was used in development
 
-readme-autoupdate was built with AI assistance at every stage, under the
-developer's direction. The work began with research, in which the developer
-used AI to explore possible approaches and tools. Based on that research, the
-developer chose the build path and designed a roadmap and a phased build plan
-together with AI. Development started only after the developer approved the
-plan. Claude Code then generated the code phase by phase, with each phase
-broken into many small parts, and each feature was committed separately.
-Throughout development, the developer directed the work and tested each change
-manually.
-
-The developer configured Claude Code to always explain the reasoning behind
-every change, and read its full explanation for each one. The developer never
-pastes API keys, tokens or other secrets into AI conversations, and the code
-they work on with AI contains no credentials.
+readme-autoupdate was built with AI assistance at every stage, under my
+direction. I started with research, using AI to explore possible approaches and
+tools. Based on that research I chose the build path and designed a roadmap and
+phased build plan together with AI.
+<!-- [PROJECT-SPECIFIC SENTENCE: to be written by Shimi] -->
+Development started only after I approved the plan. Claude Code then generated
+the code phase by phase, with each phase broken into many small parts so every
+change stayed small and reviewable. Throughout development I directed the work
+and tested each change manually. I configured Claude Code to always explain the
+reasoning behind every change, and I read its full explanation for each one. I
+never paste API keys, tokens or other secrets into any AI tool, and the code I
+work on with AI contains no credentials.
 
 ## Known limitations
 
